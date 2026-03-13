@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>STOCK REISTRATION FORM</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+  </head>
+  <style>
+    /*center everything vertically and horizontally*/
+    body,
+    html {
+      height: 150%;
+      margin: 0;
+      font-family: "Segeo", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #ffffff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /*The form card container*/
+    .form-card {
+      background-color: #e9f2ff;
+      padding: 70px;
+      border-radius: 10px;
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+      /* width: 100%; */
+      /* max-width: 900px; */
+      margin: 40px auto;
+      /*adjusts form width*/
+    }
+
+    .form-card h2 {
+      text-align: center;
+      color: #1a3d7c;
+      /*dark blue for the title*/
+      margin-bottom: 25px;
+      font-weight: bold;
+    }
+
+    /*button styling */
+    .btn {
+      width: 100px;
+      padding: 20px;
+      font-size: 16px;
+      background-color: #1a3d7c;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      margin-top: 15px;
+    }
+  </style>
+
+  <body>
+    
+    <div class="form-card" style="width: 900px">
+      <h2>NYONDO STOCK REGISTRATION FORM</h2>
+      <form>
+        <div class="row">
+          <div class="col">
+            <label for="formGroupExampleInput" class="form-label"
+              >Stock ID/Code</label
+            >
+            <input
+              type="text"
+              class="form-control"
+              placeholder="Enter stock ID/code"
+              aria-label="First name"
+            />
+          </div>
+          <div class="col">
+            <label for="formGroupExampleInput" class="form-label"
+              >Item Name</label
+            >
+            <input
+              type="text"
+              class="form-control"
+              placeholder="Enter Item name"
+              aria-label="Last name"
+            />
+          </div>
+        </div>
+        <div class="row">
+          <div class="col">
+            <label for="formGroupExampleInput" class="form-label"
+              >Quantity/Units</label
+            >
+            <input
+              type="text"
+              class="form-control"
+              placeholder="Enter Quantity/units"
+              aria-label="First name"
+            />
+          </div>
+          <div class="col">
+            <label for="formGroupExampleInput" class="form-label"
+              >Unit price/Cost price</label
+            >
+            <input
+              type="text"
+              class="form-control"
+              placeholder="Enter Unit price/Cost price"
+              aria-label="Last name"
+            />
+          </div>
+        </div>
+        <div class="row">
+          <div class="col">
+            <label for="formGroupExampleInput" class="form-label"
+              >Date of purchase/ Date Added</label
+            >
+            <input
+              type="date"
+              class="form-control"
+              placeholder=" Enter Date of purchase/ Date Added"
+              aria-label="First name"
+            />
+          </div>
+          <div class="col">
+            <label for="formGroupExampleInput" class="form-label"
+              >Selling Price</label
+            >
+            <input
+              type="text"
+              class="form-control"
+              placeholder="Enter Selling Price"
+              aria-label="Last name"
+            />
+          </div>
+        </div>
+        <div class="row">
+          <div class="col">
+            <label for="formGroupExampleInput" class="form-label"
+              >Supplier Name</label
+            >
+            <input
+              type="text"
+              class="form-control"
+              placeholder="Enter Supplier Name"
+              aria-label="First name"
+            />
+          </div>
+          <div class="col">
+            <label for="formGroupExampleInput" class="form-label"
+              >Date of purchse/Date added</label
+            >
+            <input
+              type="text"
+              class="form-control"
+              placeholder="Enter Date of purchse/Date added"
+              aria-label="Last name"
+            />
+          </div>
+        </div>
+        <div class="row">
+          <div class="col">
+            <label for="formGroupExampleInput" class="form-label"
+              >Expiry Date</label
+            >
+            <input
+              type="date"
+              class="form-control"
+              placeholder="Enter Expiry Date"
+              aria-label="First name"
+            />
+          </div>
+          <div class="col">
+            <label for="formGroupExampleInput" class="form-label"
+              >Stock location/Ware house</label
+            >
+            <input
+              type="text"
+              class="form-control"
+              placeholder="Enter stock location/Ware house"
+              aria-label="Last name"
+            />
+          </div>
+        </div>
+        <div class="col">
+          <label for="formGroupExampleInput" class="form-label"
+            >Stock Status</label
+          >
+          <select class="form-select" aria-label="Default select example">
+            <option selected>select status</option>
+            <option value="1">Available</option>
+            <option value="2">Low stock</option>
+            <option value="3">Reserved</option>
+            <option value="3">Returned</option>
+            <option value="3">In Transit</option>
+          </select>
+          <div class="col">
+            <label for="formGroupExampleInput" class="form-label"
+              >Additional remarks or notes</label
+            >
+            <input
+              type="text"
+              class="form-control"
+              placeholder="Enter any additional remarks or notes"
+              aria-label="Last name"
+            />
+          </div>
+        </div>
+        <button type="button" class="btn btn-primary">SUBMIT</button>
+      </form>
+    </div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+      integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+      integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
